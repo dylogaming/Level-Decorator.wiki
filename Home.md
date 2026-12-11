@@ -1,6 +1,6 @@
 # Level Decorator
 
-Snap any mesh to any mesh. Select a piece in the level, hover a point, see the preview, click to place.
+Decorate your levels with precision. Select a piece in the level, hover a point, see the preview, click to place.
 
 Works with the asset packs you already own: walls, fences, floors, stairs, rocks. A small basic kit is included to try it.
 
